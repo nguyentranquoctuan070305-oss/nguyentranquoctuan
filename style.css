@@ -1,0 +1,221 @@
+/* Thiết lập chung */
+body {
+    font-family: 'Montserrat', sans-serif; /* Font hiện đại, dễ đọc */
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+    background-color: #eef2f5; /* Nền sáng nhẹ */
+    color: #333;
+    font-size: 16px;
+}
+
+.cv-container {
+    max-width: 900px;
+    margin: 30px auto; /* Tăng margin top/bottom */
+    background-color: #ffffff;
+    padding: 40px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1); /* Bóng đổ mềm mại hơn */
+    border-radius: 12px; /* Góc bo tròn hơn */
+    display: flex; /* Dùng flexbox cho layout chính */
+    flex-direction: column;
+}
+
+/* Header */
+.header {
+    text-align: center;
+    padding-bottom: 25px;
+    margin-bottom: 35px;
+    border-bottom: 3px solid #007bff; /* Màu xanh Haravan */
+    background-color: #f7f9fc; /* Nền hơi khác biệt cho header */
+    padding-top: 25px;
+    border-radius: 10px 10px 0 0; /* Bo góc trên */
+}
+
+/* Ảnh đại diện */
+.profile-pic-container {
+    margin-bottom: 20px;
+}
+
+.profile-pic {
+    width: 150px; /* Kích thước ảnh */
+    height: 150px;
+    border-radius: 50%; /* Bo tròn hoàn toàn */
+    object-fit: cover; /* Đảm bảo ảnh không bị méo */
+    border: 5px solid #007bff; /* Viền xanh nổi bật */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Bóng nhẹ cho ảnh */
+}
+
+.header h1 {
+    font-family: 'Playfair Display', serif; /* Font chữ độc đáo hơn cho tên */
+    font-size: 2.8em;
+    color: #007bff;
+    margin-bottom: 8px;
+    letter-spacing: 1.5px; /* Tăng khoảng cách chữ */
+}
+
+.header h2 {
+    font-size: 1.6em;
+    color: #555;
+    font-weight: 600;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    display: inline-block;
+    margin: 5px 20px; /* Tăng khoảng cách giữa các mục */
+    font-size: 0.95em;
+    color: #666;
+}
+
+.contact-info i {
+    color: #007bff;
+    margin-right: 8px;
+}
+
+/* Các Section chính */
+.main-content {
+    padding: 0 20px; /* Tạo khoảng lề bên trong content */
+}
+
+.section {
+    margin-bottom: 35px;
+}
+
+.section h3 {
+    font-size: 1.4em;
+    color: #007bff;
+    border-bottom: 2px solid #e0e0e0; /* Đường kẻ mảnh hơn */
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+    font-weight: 700;
+    text-transform: uppercase; /* Viết hoa tiêu đề */
+    letter-spacing: 0.8px;
+}
+
+.section h3 i {
+    margin-right: 10px;
+    font-size: 1.1em; /* Icon lớn hơn chút */
+    color: #007bff;
+}
+
+/* Chi tiết từng mục (item) */
+.item {
+    margin-bottom: 15px;
+}
+
+.item h4 {
+    color: #333;
+    font-size: 1.15em;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.time-frame {
+    font-style: italic;
+    color: #777;
+    font-size: 0.9em;
+    margin-bottom: 10px;
+    display: block; /* Đảm bảo thời gian ở dòng riêng */
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+ul li {
+    margin-bottom: 8px;
+    position: relative;
+    padding-left: 25px; /* Tăng khoảng cách cho dấu chấm */
+    color: #444;
+}
+
+ul li::before {
+    content: "\2022"; /* Dấu chấm tròn */
+    color: #007bff;
+    font-weight: bold;
+    display: inline-block;
+    width: 1em;
+    margin-left: -1.5em; /* Đẩy dấu chấm vào sát lề */
+    font-size: 1.2em; /* Dấu chấm to hơn */
+    position: absolute;
+    left: 0;
+}
+
+/* Styling bổ sung */
+.bold-text {
+    font-weight: 600;
+    color: #000; /* Làm nổi bật văn bản in đậm */
+}
+
+.highlight {
+    color: #007bff;
+    font-weight: 700;
+    background-color: #e6f2ff; /* Nền nhẹ cho phần highlight */
+    padding: 2px 5px;
+    border-radius: 3px;
+}
+
+/* Layout 2 cột cho Học vấn và Kỹ năng */
+.two-columns {
+    display: flex;
+    gap: 40px; /* Tăng khoảng cách giữa 2 cột */
+    margin-bottom: 30px;
+}
+
+.two-columns .column {
+    flex: 1;
+    background-color: #fcfcfc; /* Nền nhẹ cho mỗi cột */
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #eee;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    body {
+        padding: 15px;
+    }
+    .cv-container {
+        padding: 20px;
+        margin: 20px auto;
+    }
+    .header h1 {
+        font-size: 2.2em;
+    }
+    .header h2 {
+        font-size: 1.3em;
+    }
+    .two-columns {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .contact-info p {
+        display: block;
+        margin: 8px 0;
+        text-align: center; /* Căn giữa thông tin liên hệ trên mobile */
+    }
+    .profile-pic {
+        width: 120px;
+        height: 120px;
+    }
+}
+
+/* Căn giữa chữ trong cột khi chỉ có 1 cột trên mobile */
+@media (max-width: 768px) {
+    .two-columns .column h3 {
+        text-align: center;
+    }
+    .two-columns .column .item {
+        text-align: center;
+    }
+    .two-columns .column .item h4,
+    .two-columns .column .item p {
+        text-align: center; /* Căn giữa nội dung trong cột trên mobile */
+    }
+    ul li {
+        text-align: left; /* Đảm bảo list item vẫn căn trái */
+        padding-left: 25px;
+    }
+}
